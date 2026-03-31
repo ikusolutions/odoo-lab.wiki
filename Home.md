@@ -12,7 +12,7 @@ Desarrollado por **[IKU Solutions SAS](https://www.iku.solutions)** | Autor: **Y
 - [[Quick Start]]
 - [[Comandos]]
 - [[Estructura del Workspace]]
-- [[Enterprise]]
+- [[Odoo Enterprise]]
 - [[FAQ]]
 - [[Contribuir]]
 
