@@ -56,6 +56,7 @@ Fuente de verdad del workspace. Contiene:
 ## .venv-vXX/
 
 Entornos virtuales por version de Odoo. Se crean automaticamente:
+- `.venv-v20` para Odoo 20 (Python 3.12)
 - `.venv-v19` para Odoo 19 (Python 3.11)
 - `.venv-v18` para Odoo 18 (Python 3.11)
 - `.venv-v17` para Odoo 17 (Python 3.10)

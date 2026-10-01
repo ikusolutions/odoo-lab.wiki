@@ -25,7 +25,7 @@ Desarrollado por **[IKU Solutions SAS](https://www.iku.solutions)** | Autor: **Y
 ### Caracteristicas
 
 - **Multi-proyecto** — multiples clientes/tenants en un solo workspace
-- **Multi-version** — Odoo 16, 17, 18, 19
+- **Multi-version** — Odoo 15, 16, 17, 18, 19 y 20
 - **Enterprise ready** — integra Odoo Enterprise (requiere licencia propia)
 - **VSCode integrado** — launch.json con debug configs por proyecto
 - **Entornos aislados** — venvs por version (`.venv-v19`, `.venv-v18`)
